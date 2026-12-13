@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>aikantu</id>
+    <version>0.1.0</version>
+    <title>AiKantu (AI全能看图王) v0.1.0</title>
+    <authors>Yaduo Soft</authors>
+    <owners>Yaduo Soft</owners>
+    <projectUrl>https://kantu.yaduoo.cn/</projectUrl>
+    <packageSourceUrl>https://github.com/tiyinet/chocolatey-packages</packageSourceUrl>
+    <projectSourceUrl>https://github.com/tiyinet/kantu</projectSourceUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">Freeware</license>
+    <description><![CDATA[AI全能看图王 (AiKantu) — Windows 看图软件 / 图片查看器。118 种格式秒开：JPG、PNG、HEIC、WebP、AVIF、GIF、TIFF、PSD、DWG/DXF、PDF、CBZ/CBR 漫画包，以及 17 种相机 RAW 原片；51 种格式内置解码，不装组件、不联网也能看。内置离线识字（F9）、批量转格式与压缩、发图前抹掉 EXIF/GPS 位置信息、长图与九宫格、PDF 相册、文件夹打包、打印、动图逐帧取帧、按日期归类的本地相册。主程序不含联网代码，图片不出本机，原图不改动。无广告、无捆绑、看图核心功能永久免费。
+
+Fast offline image viewer for Windows 10/11 with 118 formats (PSD, HEIC, RAW, DWG, PDF, CBZ), built-in OCR, batch convert and EXIF removal.]]></description>
+    <summary>Fast offline Windows image viewer: 118 formats incl. PSD, HEIC, RAW, DWG, PDF, CBZ; offline OCR and batch convert.</summary>
+    <releaseNotes>https://github.com/tiyinet/kantu/releases/tag/v0.1.0</releaseNotes>
+    <tags>image-viewer photo-viewer image-converter psd heic raw dwg pdf ocr exif batch-convert windows freeware</tags>
+    <copyright>Copyright (c) Yaduo Soft</copyright>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
